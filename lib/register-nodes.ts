@@ -6,7 +6,7 @@ import {
   delayNodePrototype,
   flowNodePrototype,
   randomNodePrototype,
-} from "./node-prototypes"
+} from "./node-prototypes.tsx"
 
 export function registerAllNodes() {
   registerNodePrototype(triggerNodePrototype)
