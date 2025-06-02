@@ -1,6 +1,6 @@
 "use client"
 
-import { AutoflowEditor } from "@/components/autoflow-editor"
+import { AutoflowEditor } from "@/features/flow-editor/presentation/components/autoflow-editor"
 
 export default function Home() {
   return (
