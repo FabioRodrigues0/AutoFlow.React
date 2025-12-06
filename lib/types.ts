@@ -1,22 +1,15 @@
-export interface FlowNode {
-  id: string
-  type: string
-  position: { x: number; y: number }
-  data: Record<string, any>
-  deletable?: boolean
-}
+// This file has been moved to features/flow-editor/domain/types.ts
+// Import from there instead
 
-export interface FlowEdge {
-  id: string
-  source: string
-  sourceHandle: string
-  target: string
-  targetHandle: string
-}
+import {
+  type FlowNode,
+  type FlowEdge,
+  type ConnectionPoint
+} from "../features/flow-editor/domain/types"
 
-export interface ConnectionPoint {
-  nodeId: string
-  portId: string
-  position: { x: number; y: number }
-  type: "input" | "output"
+// Re-export for backward compatibility
+export type {
+  FlowNode,
+  FlowEdge,
+  ConnectionPoint
 }

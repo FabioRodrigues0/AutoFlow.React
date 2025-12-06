@@ -1,18 +1,7 @@
-import { registerNodePrototype } from "./node-registry"
-import {
-  triggerNodePrototype,
-  actionNodePrototype,
-  conditionNodePrototype,
-  delayNodePrototype,
-  flowNodePrototype,
-  randomNodePrototype,
-} from "./node-prototypes"
+// This file has been moved to features/flow-editor/application/register-nodes.ts
+// Import from there instead
 
-export function registerAllNodes() {
-  registerNodePrototype(triggerNodePrototype)
-  registerNodePrototype(actionNodePrototype)
-  registerNodePrototype(conditionNodePrototype)
-  registerNodePrototype(delayNodePrototype)
-  registerNodePrototype(flowNodePrototype)
-  registerNodePrototype(randomNodePrototype)
-}
+import { registerAllNodes } from "@/features/flow-editor/application/register-nodes"
+
+// Re-export for backward compatibility
+export { registerAllNodes }

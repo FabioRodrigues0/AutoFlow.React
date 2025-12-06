@@ -1,25 +1,9 @@
 "use client"
 
-import type React from "react"
-import { createContext, useContext } from "react"
+// This file has been moved to features/flow-editor/presentation/components/theme-provider.tsx
+// Import from there instead
 
-interface ThemeContextType {
-  isDarkMode: boolean
-}
+import { ThemeProvider, useTheme } from "@/features/flow-editor/presentation/components/theme-provider"
 
-const ThemeContext = createContext<ThemeContextType>({ isDarkMode: false })
-
-export const useTheme = () => useContext(ThemeContext)
-
-interface ThemeProviderProps {
-  children: React.ReactNode
-  isDarkMode: boolean
-}
-
-export function ThemeProvider({ children, isDarkMode }: ThemeProviderProps) {
-  return (
-    <ThemeContext.Provider value={{ isDarkMode }}>
-      <div className={isDarkMode ? "dark" : ""}>{children}</div>
-    </ThemeContext.Provider>
-  )
-}
+// Re-export for backward compatibility
+export { ThemeProvider, useTheme }
